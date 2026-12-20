@@ -1,0 +1,1 @@
+SERVER LOG REPORT\nTotal lines: 1\nTotal words: 86\nTotal characters: 866\nSeverity counts: {'INFO': 1, 'WARNING': 1, 'ERROR': 1}\nTop 5 words: [('info', 10), ('warning', 5), ('error', 5), ('started\\n2026-12-01', 2), ('user', 2)]
